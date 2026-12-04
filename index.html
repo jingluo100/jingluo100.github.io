@@ -465,38 +465,57 @@ $(function () {
                     
 
                     <div id="recommend-sections" class="recommend">
-      <div class="row" style="margin-bottom:0;">
-      <div class="col s12 m6">
-        <div class="card hoverable" style="border-radius:12px;overflow:hidden;">
-          <a href="/2026/12/01/hanataba/">
-            <img src="/medias/film_poster.jpg" alt="《花束般的恋爱》：他们不是被生活拆散的，是被"必须一样"绑死的" width="1080" height="1512" style="display:block;width:100%;height:236px;object-fit:contain;background:#f3efe7;">
+<style>
+  .post-cards { display: flex; flex-wrap: wrap; margin: 0 -0.75rem; }
+  .post-cards .pc-col { display: flex; width: 50%; padding: 0 0.75rem; margin-bottom: 8px; box-sizing: border-box; }
+  .post-cards .pc-card { width: 100%; display: flex; flex-direction: column; margin: 0; border-radius: 12px; overflow: hidden;
+                          box-shadow: 0 2px 12px rgba(0,0,0,.08); transition: box-shadow .2s; background: #fff; }
+  .post-cards .pc-card:hover { box-shadow: 0 8px 26px rgba(0,0,0,.14); }
+  .post-cards .pc-thumb { height: 240px; background: #f4f0e8; display: block; overflow: hidden; }
+  .post-cards .pc-thumb img { width: 100%; height: 240px; object-fit: contain; display: block; }
+  .post-cards .pc-body { flex: 1 1 auto; padding: 18px 20px 6px; }
+  .post-cards .pc-title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+                          height: 3.1em; font-size: 1.02rem; font-weight: 700; line-height: 1.55; margin: 0 0 10px; }
+  .post-cards .pc-title a { color: #222; }
+  .post-cards .pc-desc { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+                         height: 5.4em; font-size: .9rem; line-height: 1.8; color: #7a7a7a; margin: 0; }
+  .post-cards .pc-foot { display: flex; align-items: center; justify-content: space-between;
+                         padding: 12px 20px; border-top: 1px solid #f1f1f1; }
+  .post-cards .pc-foot a { color: #222; font-weight: 600; font-size: .92rem; }
+  .post-cards .pc-foot span { color: #aaa; font-size: .82rem; }
+  @media (max-width: 600px) {
+    .post-cards .pc-col { width: 100%; }
+    .post-cards .pc-thumb, .post-cards .pc-thumb img { height: 210px; }
+  }
+</style>
+      <div class="post-cards">
+      <div class="pc-col">
+        <div class="pc-card">
+          <a class="pc-thumb" href="/2026/12/01/hanataba/">
+            <img src="/medias/film_poster.jpg" alt="《花束般的恋爱》：他们不是被生活拆散的，是被"必须一样"绑死的" width="1080" height="1512">
           </a>
-          <div class="card-content" style="padding:20px 20px 4px;">
-            <span class="card-title" style="font-size:1.02rem;font-weight:700;line-height:1.55;margin-bottom:10px;">
-              <a href="/2026/12/01/hanataba/" style="color:#222;">《花束般的恋爱》：他们不是被生活拆散的，是被"必须一样"绑死的</a>
-            </span>
-            <p style="color:#7a7a7a;font-size:.9rem;line-height:1.8;">都说这是爱情败给现实，其实它拍的是把"共鸣"当成"契约"的代价。从耳机隐喻、社畜三条出路到"成长命题"。</p>
+          <div class="pc-body">
+            <div class="pc-title"><a href="/2026/12/01/hanataba/">《花束般的恋爱》：他们不是被生活拆散的，是被"必须一样"绑死的</a></div>
+            <p class="pc-desc">都说这是爱情败给现实，其实它拍的是把"共鸣"当成"契约"的代价。从耳机隐喻、社畜三条出路到"成长命题"。</p>
           </div>
-          <div class="card-action" style="padding:12px 20px;border-top:1px solid #f0f0f0;">
-            <a href="/2026/12/01/hanataba/" style="color:#222;font-weight:600;">阅读全文</a>
-            <span class="right" style="color:#aaa;font-size:.82rem;">2026-12-01 · 影评</span>
+          <div class="pc-foot">
+            <a href="/2026/12/01/hanataba/">阅读全文</a>
+            <span>2026-12-01 · 影评</span>
           </div>
         </div>
       </div>
-      <div class="col s12 m6">
-        <div class="card hoverable" style="border-radius:12px;overflow:hidden;">
-          <a href="/2026/12/03/courage/">
-            <img src="/medias/book_cover.jpg" alt="《被讨厌的勇气》：它被当成鸡汤，其实是一本"责任划分手册"" width="1080" height="1512" style="display:block;width:100%;height:236px;object-fit:contain;background:#f3efe7;">
+      <div class="pc-col">
+        <div class="pc-card">
+          <a class="pc-thumb" href="/2026/12/03/courage/">
+            <img src="/medias/book_cover.jpg" alt="《被讨厌的勇气》：它被当成鸡汤，其实是一本"责任划分手册"" width="1080" height="1512">
           </a>
-          <div class="card-content" style="padding:20px 20px 4px;">
-            <span class="card-title" style="font-size:1.02rem;font-weight:700;line-height:1.55;margin-bottom:10px;">
-              <a href="/2026/12/03/courage/" style="color:#222;">《被讨厌的勇气》：它被当成鸡汤，其实是一本"责任划分手册"</a>
-            </span>
-            <p style="color:#7a7a7a;font-size:.9rem;line-height:1.8;">它把创伤说得太轻，但在"谁该为结果负责"这件事上，给出了少见的清醒。承认争议，再谈它哪儿有用。</p>
+          <div class="pc-body">
+            <div class="pc-title"><a href="/2026/12/03/courage/">《被讨厌的勇气》：它被当成鸡汤，其实是一本"责任划分手册"</a></div>
+            <p class="pc-desc">它把创伤说得太轻，但在"谁该为结果负责"这件事上，给出了少见的清醒。承认争议，再谈它哪儿有用。</p>
           </div>
-          <div class="card-action" style="padding:12px 20px;border-top:1px solid #f0f0f0;">
-            <a href="/2026/12/03/courage/" style="color:#222;font-weight:600;">阅读全文</a>
-            <span class="right" style="color:#aaa;font-size:.82rem;">2026-12-03 · 书评</span>
+          <div class="pc-foot">
+            <a href="/2026/12/03/courage/">阅读全文</a>
+            <span>2026-12-03 · 书评</span>
           </div>
         </div>
       </div>
